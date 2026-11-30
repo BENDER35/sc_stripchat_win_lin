@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+b08a0bcafb8c9e14104e393494bfe793825d655ccf1bb82c607f9434018736c5  sc_stripchat_win_lin_v1.0.0.zip
+4333cea60cd220407402edb5f7b83304833d5e3f0917f237fc4692da151a7491  install_stripchat.ps1
